@@ -1,0 +1,254 @@
+{
+  "slac_1": {
+    "file": "gallery/slac_1.webp",
+    "label": "SLAC National Accelerator Laboratory",
+    "title": "File:HD.6B.488 (11239887055).jpg",
+    "license": "Public domain",
+    "artist": "ENERGY.GOV",
+    "url": "https://commons.wikimedia.org/wiki/File%3AHD.6B.488%20%2811239887055%29.jpg",
+    "bytes": 59828
+  },
+  "genentech_1": {
+    "file": "gallery/genentech_1.webp",
+    "label": "Genentech South San Francisco",
+    "title": "File:Genentech HQ campus Buildings 13-15.JPG",
+    "license": "CC BY 3.0",
+    "artist": "BrokenSphere",
+    "url": "https://commons.wikimedia.org/wiki/File%3AGenentech%20HQ%20campus%20Buildings%2013-15.JPG",
+    "bytes": 64200
+  },
+  "nasa_ames_1": {
+    "file": "gallery/nasa_ames_1.webp",
+    "label": "NASA Ames Research Center",
+    "title": "File:Hangar One at Moffett Field 1963.jpg",
+    "license": "Public domain",
+    "artist": "NASA",
+    "url": "https://commons.wikimedia.org/wiki/File%3AHangar%20One%20at%20Moffett%20Field%201963.jpg",
+    "bytes": 40658
+  },
+  "ucsd_moores_1": {
+    "file": "gallery/ucsd_moores_1.webp",
+    "label": "UC San Diego Health / Moores Cancer Center",
+    "title": "File:Jacobs Medical Center.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "TritonsRising",
+    "url": "https://commons.wikimedia.org/wiki/File%3AJacobs%20Medical%20Center.jpg",
+    "bytes": 26972
+  },
+  "ucr_1": {
+    "file": "gallery/ucr_1.webp",
+    "label": "UC Riverside campus",
+    "title": "File:UC Riverside campus as viewed from Box Spring Mountain.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Advythr",
+    "url": "https://commons.wikimedia.org/wiki/File%3AUC%20Riverside%20campus%20as%20viewed%20from%20Box%20Spring%20Mountain.jpg",
+    "bytes": 53170
+  },
+  "ruhs_2": {
+    "file": "gallery/ruhs_2.webp",
+    "label": "Moreno Valley / Box Springs",
+    "title": "File:Moreno Valley \"M\" from Moreno Valley, California.jpg",
+    "license": "CC0",
+    "artist": "Z3lvs",
+    "url": "https://commons.wikimedia.org/wiki/File%3AMoreno%20Valley%20%22M%22%20from%20Moreno%20Valley%2C%20California.jpg",
+    "bytes": 111280
+  },
+  "va_paloalto_2": {
+    "file": "gallery/va_paloalto_2.webp",
+    "label": "Palo Alto foothills research corridor",
+    "title": "File:California Avenue station building, November 2008.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Don DeBold from San Jose, CA, USA",
+    "url": "https://commons.wikimedia.org/wiki/File%3ACalifornia%20Avenue%20station%20building%2C%20November%202008.jpg",
+    "bytes": 36208
+  },
+  "slac_2": {
+    "file": "gallery/slac_2.webp",
+    "label": "SLAC linear accelerator campus",
+    "title": "File:SLAC detector.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Justin Lebar",
+    "url": "https://commons.wikimedia.org/wiki/File%3ASLAC%20detector.jpg",
+    "bytes": 80464
+  },
+  "genentech_2": {
+    "file": "gallery/genentech_2.webp",
+    "label": "Genentech South San Francisco",
+    "title": "File:Genentech Building 31.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Coolcaesar",
+    "url": "https://commons.wikimedia.org/wiki/File%3AGenentech%20Building%2031.jpg",
+    "bytes": 72320
+  },
+  "lbnl_1": {
+    "file": "gallery/lbnl_1.webp",
+    "label": "Lawrence Berkeley National Lab",
+    "title": "File:Advanced Light Source building (52230759447).jpg",
+    "license": "Public domain",
+    "artist": "U.S. Department of Energy from United States",
+    "url": "https://commons.wikimedia.org/wiki/File%3AAdvanced%20Light%20Source%20building%20%2852230759447%29.jpg",
+    "bytes": 105652
+  },
+  "nasa_ames_2": {
+    "file": "gallery/nasa_ames_2.webp",
+    "label": "NASA Ames Research Center",
+    "title": "File:Aerial View of the NASA Ames Research Center - GPN-2000-001560.jpg",
+    "license": "Public domain",
+    "artist": "NASA",
+    "url": "https://commons.wikimedia.org/wiki/File%3AAerial%20View%20of%20the%20NASA%20Ames%20Research%20Center%20-%20GPN-2000-001560.jpg",
+    "bytes": 136774
+  },
+  "vertex_2": {
+    "file": "gallery/vertex_2.webp",
+    "label": "Torrey Pines research corridor",
+    "title": "File:2019 Salk Institute north building from east.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Beyond My Ken",
+    "url": "https://commons.wikimedia.org/wiki/File%3A2019%20Salk%20Institute%20north%20building%20from%20east.jpg",
+    "bytes": 27684
+  },
+  "scripps_1": {
+    "file": "gallery/scripps_1.webp",
+    "label": "Scripps Research La Jolla",
+    "title": "File:Beckman exterior TSRI.png",
+    "license": "CC BY-SA 4.0",
+    "artist": "Biomedicalbuff",
+    "url": "https://commons.wikimedia.org/wiki/File%3ABeckman%20exterior%20TSRI.png",
+    "bytes": 32582
+  },
+  "neurocrine_1": {
+    "file": "gallery/neurocrine_1.webp",
+    "label": "Carmel Valley / Sorrento biotech",
+    "title": "File:Carmel Valley Hiking Trail.jpg",
+    "license": "CC BY 4.0",
+    "artist": "Erin Asadourian",
+    "url": "https://commons.wikimedia.org/wiki/File%3ACarmel%20Valley%20Hiking%20Trail.jpg",
+    "bytes": 40342
+  },
+  "neurocrine_2": {
+    "file": "gallery/neurocrine_2.webp",
+    "label": "Torrey Pines canyon vista",
+    "title": "File:Overlooking the steep Torrey Sandstone cliffs of Torrey Pines State Natural Resever and Black's Beach below.jpg",
+    "license": "CC0",
+    "artist": "Stch2022",
+    "url": "https://commons.wikimedia.org/wiki/File%3AOverlooking%20the%20steep%20Torrey%20Sandstone%20cliffs%20of%20Torrey%20Pines%20State%20Natural%20Resever%20and%20Black%27s%20Beach%20below.jpg",
+    "bytes": 125404
+  },
+  "ucsd_moores_2": {
+    "file": "gallery/ucsd_moores_2.webp",
+    "label": "UC San Diego La Jolla campus",
+    "title": "File:Altman Clinical and Translational Research Institute building.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "TritonsRising",
+    "url": "https://commons.wikimedia.org/wiki/File%3AAltman%20Clinical%20and%20Translational%20Research%20Institute%20building.jpg",
+    "bytes": 54926
+  },
+  "ucr_2": {
+    "file": "gallery/ucr_2.webp",
+    "label": "UC Riverside Bell Tower",
+    "title": "File:A Gary Anderson Graduate School of Managment.JPG",
+    "license": "CC BY-SA 3.0",
+    "artist": "Amerique, Americanist",
+    "url": "https://commons.wikimedia.org/wiki/File%3AA%20Gary%20Anderson%20Graduate%20School%20of%20Managment.JPG",
+    "bytes": 84500
+  },
+  "va_ll_2": {
+    "file": "gallery/va_ll_2.webp",
+    "label": "Loma Linda / I-215 corridor",
+    "title": "File:Loma Linda, Loma Linda University and Medical center.jpg",
+    "license": "CC0",
+    "artist": "TigranKarakhanyan",
+    "url": "https://commons.wikimedia.org/wiki/File%3ALoma%20Linda%2C%20Loma%20Linda%20University%20and%20Medical%20center.jpg",
+    "bytes": 63734
+  },
+  "coh_2": {
+    "file": "gallery/coh_2.webp",
+    "label": "Duarte foothills / I-210 corridor",
+    "title": "File:CItyofHope2021.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Platinummedia",
+    "url": "https://commons.wikimedia.org/wiki/File%3ACItyofHope2021.jpg",
+    "bytes": 120046
+  },
+  "stanford_2": {
+    "file": "gallery/stanford_2.webp",
+    "label": "Stanford University Main Quad",
+    "title": "File:Stanford University Main Quad May 2011 005.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "King of Hearts",
+    "url": "https://commons.wikimedia.org/wiki/File%3AStanford%20University%20Main%20Quad%20May%202011%20005.jpg",
+    "bytes": 58504
+  },
+  "va_paloalto_1": {
+    "file": "gallery/va_paloalto_1.webp",
+    "label": "Palo Alto medical corridor",
+    "title": "File:Stanford Medical Center.JPG",
+    "license": "CC BY-SA 3.0",
+    "artist": "Robert Skolmen Bobskol854",
+    "url": "https://commons.wikimedia.org/wiki/File%3AStanford%20Medical%20Center.JPG",
+    "bytes": 81850
+  },
+  "lbnl_2": {
+    "file": "gallery/lbnl_2.webp",
+    "label": "Lawrence Berkeley Lab hills",
+    "title": "File:Berkeley-GGbridge-from-Lab.jpg",
+    "license": "CC BY-SA 2.5",
+    "artist": "User:Introvert",
+    "url": "https://commons.wikimedia.org/wiki/File%3ABerkeley-GGbridge-from-Lab.jpg",
+    "bytes": 61866
+  },
+  "scripps_2": {
+    "file": "gallery/scripps_2.webp",
+    "label": "Scripps / La Jolla biomedical coast",
+    "title": "Wikipedia:Scripps_Institution_of_Oceanography",
+    "license": "Wikimedia Commons",
+    "artist": "Wikimedia Commons contributors",
+    "url": "https://en.wikipedia.org/wiki/Scripps_Institution_of_Oceanography",
+    "bytes": 49676
+  },
+  "ruhs_1": {
+    "file": "gallery/ruhs_1.webp",
+    "label": "Moreno Valley / Riverside County",
+    "title": "File:Riverside County Courthouse, 1903.jpg",
+    "license": "CC BY-SA 2.0",
+    "artist": "michael h j  c",
+    "url": "https://commons.wikimedia.org/wiki/File%3ARiverside%20County%20Courthouse%2C%201903.jpg",
+    "bytes": 26256
+  },
+  "va_ll_1": {
+    "file": "gallery/va_ll_1.webp",
+    "label": "Loma Linda medical corridor",
+    "title": "File:Loma Linda University Dennis and Carol Troesh Medical Campus.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Lroehlig",
+    "url": "https://commons.wikimedia.org/wiki/File%3ALoma%20Linda%20University%20Dennis%20and%20Carol%20Troesh%20Medical%20Campus.jpg",
+    "bytes": 75044
+  },
+  "eisenhower_1": {
+    "file": "gallery/eisenhower_1.webp",
+    "label": "Rancho Mirage / Coachella Valley",
+    "title": "File:Rancho Mirage CA.JPG",
+    "license": "CC BY-SA 3.0",
+    "artist": "Patrick Pelster",
+    "url": "https://commons.wikimedia.org/wiki/File%3ARancho%20Mirage%20CA.JPG",
+    "bytes": 46132
+  },
+  "vertex_1": {
+    "file": "gallery/vertex_1.webp",
+    "label": "Torrey Pines biotech mesa",
+    "title": "File:La Jolla, CA - Torrey Pines Gliderport - 1.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Jarek Tuszy\u0144ski",
+    "url": "https://commons.wikimedia.org/wiki/File%3ALa%20Jolla%2C%20CA%20-%20Torrey%20Pines%20Gliderport%20-%201.jpg",
+    "bytes": 30340
+  },
+  "eisenhower_2": {
+    "file": "gallery/eisenhower_2.webp",
+    "label": "Coachella Valley & San Jacinto Mountains",
+    "title": "Wikipedia:Coachella_Valley",
+    "license": "Wikimedia Commons",
+    "artist": "Wikimedia Commons contributors",
+    "url": "https://en.wikipedia.org/wiki/Coachella_Valley",
+    "bytes": 86534
+  }
+}
